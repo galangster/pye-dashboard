@@ -1,0 +1,151 @@
+{
+  "checkTime": "2027-01-02T16:45:16.447Z",
+  "displayTime": "Sat, Jan 2, 11:45 AM ET (6:45 AM HST)",
+  "allHealthy": true,
+  "results": [
+    {
+      "name": "Protect Young Eyes",
+      "url": "https://www.protectyoungeyes.com/",
+      "status": "up",
+      "responseTime": 457,
+      "httpCode": 200,
+      "error": null,
+      "downSince": null,
+      "warnings": [],
+      "lastChecked": "2027-01-02T16:45:16.447Z",
+      "sslDaysLeft": 37,
+      "domainExpiresAt": "2031-04-07T03:50:28Z",
+      "webflow": null,
+      "uptime24h": 100,
+      "uptime7d": 100,
+      "trend": "stable"
+    },
+    {
+      "name": "Protect Young Eyes (no www)",
+      "url": "https://protectyoungeyes.com/",
+      "status": "up",
+      "responseTime": 358,
+      "httpCode": 200,
+      "error": null,
+      "downSince": null,
+      "warnings": [],
+      "lastChecked": "2027-01-02T16:45:16.447Z",
+      "sslDaysLeft": 44,
+      "domainExpiresAt": "2031-04-07T03:50:28Z",
+      "webflow": null,
+      "uptime24h": 100,
+      "uptime7d": 100,
+      "trend": "stable"
+    },
+    {
+      "name": "Tech Ready Family",
+      "url": "https://www.techreadyfamily.com/",
+      "status": "up",
+      "responseTime": 247,
+      "httpCode": 200,
+      "error": null,
+      "downSince": null,
+      "warnings": [
+        "Domain expires in 15 days"
+      ],
+      "lastChecked": "2027-01-02T16:45:16.447Z",
+      "sslDaysLeft": 35,
+      "domainExpiresAt": "2027-01-17T18:57:21Z",
+      "webflow": null,
+      "uptime24h": 100,
+      "uptime7d": 100,
+      "trend": "stable"
+    },
+    {
+      "name": "Tech Ready Family (no www)",
+      "url": "https://techreadyfamily.com/",
+      "status": "up",
+      "responseTime": 871,
+      "httpCode": 200,
+      "error": null,
+      "downSince": null,
+      "warnings": [
+        "Domain expires in 15 days"
+      ],
+      "lastChecked": "2027-01-02T16:45:16.447Z",
+      "sslDaysLeft": 35,
+      "domainExpiresAt": "2027-01-17T18:57:21Z",
+      "webflow": null,
+      "uptime24h": 100,
+      "uptime7d": 100,
+      "trend": "stable"
+    },
+    {
+      "name": "Ten Billion Minutes",
+      "url": "https://www.tenbillionminutes.org/",
+      "status": "up",
+      "responseTime": 288,
+      "httpCode": 200,
+      "error": null,
+      "downSince": null,
+      "warnings": [
+        "Domain expires in 6 days"
+      ],
+      "lastChecked": "2027-01-02T16:45:16.447Z",
+      "sslDaysLeft": 52,
+      "domainExpiresAt": "2027-01-08T21:26:40.123Z",
+      "webflow": null,
+      "uptime24h": 100,
+      "uptime7d": 100,
+      "trend": "stable"
+    },
+    {
+      "name": "Ten Billion Minutes (no www)",
+      "url": "https://tenbillionminutes.org/",
+      "status": "up",
+      "responseTime": 511,
+      "httpCode": 200,
+      "error": null,
+      "downSince": null,
+      "warnings": [
+        "Domain expires in 6 days"
+      ],
+      "lastChecked": "2027-01-02T16:45:16.447Z",
+      "sslDaysLeft": 36,
+      "domainExpiresAt": "2027-01-08T21:26:40.123Z",
+      "webflow": null,
+      "uptime24h": 100,
+      "uptime7d": 100,
+      "trend": "stable"
+    },
+    {
+      "name": "Better Tech Project",
+      "url": "https://www.bettertechproject.org/",
+      "status": "up",
+      "responseTime": 426,
+      "httpCode": 200,
+      "error": null,
+      "downSince": null,
+      "warnings": [],
+      "lastChecked": "2027-01-02T16:45:16.447Z",
+      "sslDaysLeft": 47,
+      "domainExpiresAt": "2027-10-07T20:41:02.711Z",
+      "webflow": null,
+      "uptime24h": 100,
+      "uptime7d": 100,
+      "trend": "stable"
+    },
+    {
+      "name": "Better Tech Project (no www)",
+      "url": "https://bettertechproject.org/",
+      "status": "up",
+      "responseTime": 800,
+      "httpCode": 200,
+      "error": null,
+      "downSince": null,
+      "warnings": [],
+      "lastChecked": "2027-01-02T16:45:16.447Z",
+      "sslDaysLeft": 86,
+      "domainExpiresAt": "2027-10-07T20:41:02.711Z",
+      "webflow": null,
+      "uptime24h": 100,
+      "uptime7d": 100,
+      "trend": "stable"
+    }
+  ]
+}
